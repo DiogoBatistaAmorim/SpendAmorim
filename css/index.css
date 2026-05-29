@@ -1,0 +1,274 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* tira margens do header */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ html {
+    scroll-behavior: smooth;
+}
+
+/*Fonts*/
+
+/* <weight>: Use a value from 200 to 1000
+<uniquifier>: Use a unique and descriptive class name */
+
+.nunito {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(14, 14, 138);
+}
+
+/* <weight>: Use a value from 200 to 900
+<uniquifier>: Use a unique and descriptive class name */
+
+.sn-pro {
+  font-family: "SN Pro", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.sn-pro-green {
+  font-family: "SN Pro", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: #316e14;
+}
+/*body*/
+body{
+   background-color: gray;
+
+}
+
+/*header*/
+header {
+    
+    background-color: rgb(230, 241, 250);
+    text-align: center;
+    padding: 20px;
+}
+    .logo{
+        width: 120px;
+        box-shadow: 5px 5px 10px rgb(18, 59, 172);
+        /* filter: drop-shadow( 5px 5px 10px rgb(18, 59, 172)); */
+        border-radius: 100px;
+    }
+
+.navbar {
+    background-color: #316e14; 
+}
+
+  .navbar .nav-link {
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+  }
+
+  .navbar .nav-link:hover {
+      color: #c8ffb0;
+  }
+
+  .navbar-brand span {
+      font-weight: bold;
+      font-size: 20px;
+  }
+
+  .logo-menu{
+      width: 40px;
+  }
+
+/*main*/
+
+.hero-section{
+    height: 600px;
+}
+
+    .carousel-item img {
+        object-fit: cover;
+        height: 600px;
+        filter: brightness(0.5);
+    }
+    
+    .carousel-caption {
+        bottom: 0;
+        top: 0;
+    }
+
+    .carousel-caption h1,
+    .carousel-caption h2{
+        color: white;
+        text-shadow: 2px 2px 10px black;
+        font-family: nunito;
+    }
+    
+    .carousel-caption p {
+        color: white;
+        text-shadow: 2px 2px 10px black;
+        font-family: sn-pro;
+    }
+
+
+
+.features-section{
+    padding: 20px;
+    background-color: rgb(230, 241, 250);
+    border-radius: 30px;
+}
+    .card-features{
+        text-align: center;
+        box-shadow: 5px 5px 10px green;
+    }
+    .card-features:hover{
+        transform:scale(1.05);
+    }
+
+
+.details-section{
+    padding: 20px;
+    background-color: rgb(230, 241, 250);
+    border-radius: 30px;
+}
+
+.tecnologias-card{
+        text-align: center;
+        box-shadow: 5px 5px 10px green;
+    
+
+}
+
+    .tecnologias-card:hover{
+     transform:scale(1.07);
+
+    }
+
+.arquitetura-section{
+    padding: 20px;
+    background-color: rgb(230, 241, 250);
+    border-radius: 30px;
+}
+
+
+/* footer */
+footer{
+    position: relative;
+    background-color: #222;
+    text-align: center;
+    color: white;
+}
+
+.ul-footer {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+
+}
+
+.ul-footer li{
+  margin: 0;
+  padding: 0;
+}
+
+.ul-footer li a {
+  width: 60px;
+  height: 60px;
+  font-size: 25px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #fff;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.ul-footer li a .icon {
+  position: relative;
+  color: #262626;
+  transition: .5s;
+  z-index: 3;
+}
+
+.ul-footer li a:hover .icon {
+  color: #fff;
+  transform: rotateY(360deg);
+}
+
+.ul-footer li a:before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #f00;
+  transition: .5s;
+  z-index: 2;
+}
+
+.ul-footer li a:hover:before {
+  top: 0;
+}
+
+.ul-footer li:nth-child(1) a:before{
+  background: #3b5999;
+}
+
+.ul-footer li:nth-child(2) a:before{
+  background: black;
+}
+
+.ul-footer li:nth-child(3) a:before {
+  background: #0077b5;
+}
+
+
+.ul-footer li:nth-child(4) a:before {
+  background: linear-gradient(
+    45deg,
+    #405de6,
+    #5851db,
+    #833ab4,
+    #c13584,
+    #e1306c,
+    #fd1d1d,
+    #f56040,
+    #f77737,
+    #fcaf45,
+    #ffdc80
+  );
+}
+
+
+/* para ajustar o tamanho do codigo para outros dispositivos */
+
+@media (max-width: 768px) {
+  .ul-footer li a {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ul-footer li a {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}
